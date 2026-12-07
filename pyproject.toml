@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "alyxruntime-utils"
+version = "0.1.1"
+description = "Helpers for alyxruntime: files.get_file('x').download() and more."
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [{ name = "Prankapple" }]
+dependencies = ["alyxruntime>=0.8.1"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
